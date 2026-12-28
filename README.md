@@ -18,10 +18,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0414-third-maximum-number](https://github.com/maneeth-patel/LeetCode/tree/master/0414-third-maximum-number) |
 | [1051-height-checker](https://github.com/maneeth-patel/LeetCode/tree/master/1051-height-checker) |
 ## Sorting
 |  |
 | ------- |
+| [0414-third-maximum-number](https://github.com/maneeth-patel/LeetCode/tree/master/0414-third-maximum-number) |
 | [1051-height-checker](https://github.com/maneeth-patel/LeetCode/tree/master/1051-height-checker) |
 ## Counting Sort
 |  |

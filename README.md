@@ -15,4 +15,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/maneeth-patel/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+## Array
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/maneeth-patel/LeetCode/tree/master/1051-height-checker) |
+## Sorting
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/maneeth-patel/LeetCode/tree/master/1051-height-checker) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/maneeth-patel/LeetCode/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/maneeth-patel/LeetCode/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->

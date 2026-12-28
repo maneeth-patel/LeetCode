@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0414-third-maximum-number](https://github.com/maneeth-patel/LeetCode/tree/master/0414-third-maximum-number) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/maneeth-patel/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1051-height-checker](https://github.com/maneeth-patel/LeetCode/tree/master/1051-height-checker) |
 ## Sorting
 |  |
@@ -33,4 +34,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/maneeth-patel/LeetCode/tree/master/1051-height-checker) |
+## Math
+|  |
+| ------- |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/maneeth-patel/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 <!---LeetCode Topics End-->

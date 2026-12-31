@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/maneeth-patel/LeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/maneeth-patel/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 ## String
 |  |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/maneeth-patel/LeetCode/tree/master/0001-two-sum) |
 | [0414-third-maximum-number](https://github.com/maneeth-patel/LeetCode/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/maneeth-patel/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1051-height-checker](https://github.com/maneeth-patel/LeetCode/tree/master/1051-height-checker) |

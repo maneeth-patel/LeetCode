@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/maneeth-patel/LeetCode/tree/master/0009-palindrome-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/maneeth-patel/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 ## Graph Theory
 |  |
